@@ -150,3 +150,7 @@ python -m pytest        # offline tests: parsing, type inference, Notion payload
 
 The tests use `tests/fixtures/sample_export.csv`, which matches a real Ads
 Manager export, and need no network access or credentials.
+
+## Software license
+
+The original software is available under [MITNC-1.0](LICENSE), which excludes Anthropic and the other parties defined in Section 2. CSV exports, sample data and other non-code content are excluded.
